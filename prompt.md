@@ -172,11 +172,11 @@ O documento deve ser curto. Não copie o código dos testes: cite o arquivo e o 
 ```markdown
 # TDD — [Funcionalidade ou defeito]
 
-**Status:** [✅ Concluído / ⏳ Em andamento]
-**Projeto:** [nome] — **Tipo:** [nova / correção / mudança de regra]
-**Ferramentas:** [linguagem, biblioteca de teste]
-**Técnicas usadas:** [técnica — motivo em uma frase]
-**Data:** [informada pelo usuário ou "Não informado"]
+- **Status:** [✅ Concluído / ⏳ Em andamento]
+- **Projeto:** [nome] — **Tipo:** [nova / correção / mudança de regra]
+- **Ferramentas:** [linguagem, biblioteca de teste]
+- **Técnicas usadas:** [técnica — motivo em uma frase]
+- **Data:** [informada pelo usuário ou "Não informado"]
 
 ## 1. Requisitos
 | ID | Requisito | Origem |
