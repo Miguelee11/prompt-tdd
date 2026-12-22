@@ -58,6 +58,13 @@ README.md               # Este arquivo
 | `/doc` | Gera ou atualiza o `TDD.md` |
 | `/revisar` | Aponta lacunas em testes já existentes |
 
+## Exemplo real
+
+Correção de um defeito em uma API de estoque, que aceitava quantidade negativa:
+
+- [TDD.md gerado](https://github.com/Miguelee11/testes-unitarios-api-estoque/blob/master/TDD.md)
+- Commits do ciclo: [🔴 vermelho](https://github.com/Miguelee11/testes-unitarios-api-estoque/commit/08cc88c), [🟢 verde](https://github.com/Miguelee11/testes-unitarios-api-estoque/commit/4e13747) e [🔵 refatorar](https://github.com/Miguelee11/testes-unitarios-api-estoque/commit/94e3558)
+
 ## Cuidados embutidos no prompt
 
 - Não declara que um teste passou sem execução comprovada
